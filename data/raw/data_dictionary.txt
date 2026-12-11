@@ -1,0 +1,13 @@
+country: Geographic location
+year: Year of observation
+iso_code: 3-letter country code (empty for regions like World)
+population: Population, people
+gdp: Total economic output, international-$ in 2011 prices
+co2: Annual CO2 emissions, million tonnes
+co2_per_capita: CO2 emissions per person, tonnes per person
+co2_growth_prct: Annual growth in CO2 emissions, percent
+coal_co2: CO2 from coal, million tonnes
+oil_co2: CO2 from oil, million tonnes
+gas_co2: CO2 from gas, million tonnes
+cement_co2: CO2 from cement, million tonnes
+cumulative_co2: Total CO2 emitted since the first year on record, million tonnes
