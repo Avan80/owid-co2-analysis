@@ -1,0 +1,21 @@
+United States: G7
+Japan: G7
+Germany: G7
+United Kingdom: G7
+France: G7
+Italy: G7
+Canada: G7
+China: BRICS
+India: BRICS
+Russia: BRICS
+Brazil: BRICS
+South Africa: BRICS
+Egypt: BRICS
+Iran: BRICS
+Ethiopia: BRICS
+Saudi Arabia: GCP
+United Arab Emirates: GCP
+Qatar: GCP
+Kuwait: GCP
+Bahrain: GCP
+Oman: GCP
